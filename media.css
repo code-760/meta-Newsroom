@@ -1,0 +1,45 @@
+@media only screen and (min-width:0px) and (max-width:575px) {
+   header{
+    width: 575px;
+
+}
+.headerleft nav{
+    display: none;
+
+}
+section{
+    width: 575px;
+}
+
+.bannrtop{
+    width: 575px;
+}
+.bannrtop h1{
+   text-align: center;
+   margin:10px;
+    
+}
+.top{
+    flex-direction: column;
+    padding: 10px 30px;
+}
+.bannrmid{
+    flex-direction: column;
+}
+.bannrmanu{
+    display: none;
+}
+.bannrbottomitem{
+    width: 575px;
+}
+.bottomitem{
+    width: 575px;
+    flex-direction: column;
+}
+.footerbottom{
+    width: 575px;
+}
+   
+
+
+}

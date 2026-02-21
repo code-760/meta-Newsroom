@@ -1,0 +1,509 @@
+* {
+     font-family: "Inter", sans-serif;
+     padding: 0px;
+     margin: 0px;
+     box-sizing: border-box;
+     text-decoration: none;
+     list-style-type: none;
+
+}
+
+header {
+     width: 100%;
+     position:sticky;
+     top: 0px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     box-shadow: 0px 2px 10px 0px #ccc;
+     z-index: 9;
+     background-color: white;
+}
+
+
+.headerleft {
+     display: flex;
+     align-items: center;
+}
+
+figure {
+     margin: 20px 30px;
+     display: flex;
+     align-items: center;
+     gap: 2px;
+}
+
+figure>i {
+     color: #0080FB;
+     
+}
+
+.headerleft>nav>ul {
+     display: flex;
+
+}
+
+.headerleft>nav>ul>li {
+     
+     padding: 30px 10px;
+     font-size: 15px;
+}
+.headerleft>nav>ul>li>a{
+     color: black;
+
+}
+.headerleft>nav>ul>li>img{
+     rotate: -90deg;
+}
+.headerleft>nav>ul>li>img:hover{
+     rotate: 90deg;
+    
+}
+.headerleft>nav>ul>li:hover{
+     border-bottom:1px solid red ;
+     
+}
+
+.headerleft>nav>ul>li:hover .megamanu {
+      display:flex;
+       
+
+} 
+
+.megamanu {
+     position: absolute;
+     left: 0px;
+     width: 100%;
+     background-color: white;
+     margin-top: 31px;
+     flex-wrap: wrap;
+     display: none;
+     padding: 10px 150px; 
+}
+
+.megamanuitem{
+     flex-basis:20%;    
+}
+
+.megamanuitem samp {
+     padding: 10px 20px;
+     font-size: 20px;
+
+}
+
+.megamanuitem>ul>li {
+     padding: 10px 30px;
+
+}
+.headerright {
+     display: flex;
+     gap: 30px;
+     padding: 10px 30px;
+     align-items: center;
+
+}
+.headerright nav{
+     border-right: 1px solid #ccc;
+     padding: 20px;
+}
+.headerright nav li img {
+     rotate: -90deg;
+     margin-left: 5px;
+}
+.headerright nav li img:hover{
+     rotate: 90deg;
+
+}
+.bannrtop{
+     width: 100%;
+     margin: auto;
+}
+.bannrtop>h1{
+     font-size: 50px;
+    margin: 23px 99px 15px 54px;
+     color: #666666;
+}
+.top{
+    padding: 20px 50px;
+     margin: 20px auto;
+     display: flex;
+     align-items: center;
+}
+.topleft{
+flex-basis: 60%;
+
+}
+.topleft h2{
+     font-size: 30px;
+     text-transform: uppercase;
+     margin: 20px 0px ;
+     color: #666666;
+     word-spacing: 5px;
+    
+
+}
+.topleft img{
+     width: 100%;
+     scale: 1;
+}
+
+.topleft img:hover{
+     scale: 1.1;
+      overflow: hidden;
+
+}
+.metaimg{
+     overflow: hidden;
+
+}
+.topcontent h3{
+     font-size: 18px;
+     margin-top: 20px;
+     color: #666666;
+     width: 40px;
+     border-bottom:2px solid #006AE5 ;
+     
+}
+.topcontent h1{
+     font-size: 46px;
+     padding: 15px 0px;
+     font-weight: 400;
+   
+
+}
+.topcontent p{
+     padding: 10px 0px ;
+     font-size: 18px;
+       color: #666666;
+
+}
+.topcontent h6{
+     padding: 10px 0px ;
+     font-size: 18px;
+     font-weight: 300;
+}
+
+.topright
+{
+     flex-grow: 1;
+     margin-left:20px ;
+
+}
+.pert{
+     display:flex;
+     padding: 20px 20px;
+}
+
+.partleft h3{
+     padding: 10px ;
+     font-weight: 500;
+          
+}
+.partleft h1{
+     padding: 10px 0px;
+     font-weight:400 ;
+}.partleft p{
+     padding: 10px 0px;
+     color: #666666;
+}
+.partleft h4{
+     font-weight: 200;
+     color: #666666;
+}
+.partright{
+     width: 100%;
+     overflow:hidden;
+}
+.partrightimg1{
+     flex-grow: 1;
+     background-image: url(images/Instagram-Features-to-Help-You-Connect_Thumbnail.gif);
+     background-position:center ;
+     background-size:cover ;
+     display: flex;
+     width: 100%;
+     height: 217px;
+     scale: 1;
+    
+}
+.partrightimg1:hover{
+     scale: 1.02;
+}
+.partrightimg2 {
+     background-image: url(images/images08.jpg);
+     display: flex;
+     width: 100%;
+     height: 217px;
+     background-position: center;
+     background-size:cover ;
+     scale: 1;
+
+}
+.partrightimg2:hover{
+     scale: 1.02;
+}
+.partrightimg3 {
+     background-image: url(images/images09.jpg);
+     display: flex;
+     width: 100%;
+     height: 217px;
+     background-position: center;
+     background-size:cover ;
+     scale: 1;
+}
+.partrightimg3:hover{
+     scale: 1.02;
+}
+.bannrmid{
+     width: 100%;
+     margin: auto;
+     display: flex;
+     background-color: #ccc;
+    
+}
+.bannrmidleft{
+     flex-basis: 50%;
+     display: flex;
+     align-items: center;
+     padding: 30px;
+
+}
+.midleftcontent h2{
+     padding: 20px  0px;
+     font-size: 20px;
+     font-weight: 600;
+
+}
+.midleftcontent h1{
+     font-size: 57px;
+     padding-bottom: 10px;
+     font-weight: 500;
+}
+.midleftcontent p{
+     padding-bottom:10px ;
+     font-weight: 400;
+      color: #666666;
+}
+.midleftcontent h3{
+     font-weight: 400;
+     font-size: 18px;
+     color: #666666;
+}
+.bannrmidright{
+     flex-grow: 1;
+    padding-right: 10px;
+    overflow: hidden;
+}
+.midrightimg{
+     display: flex;
+width: 100%;
+     background-image: url(images/Meta-AI_Video-Editing_Thumbnail.gif);
+     background-position:center;
+     background-size: cover;
+     height: 500px;
+     scale: 1;
+    
+}
+.midrightimg:hover{
+     scale: 1.01;
+}
+.bannrbottom{
+     width: 100%;
+     margin: 30px auto;
+     display: flex;
+}
+.bannrmanu{
+flex-basis: 20%;
+padding: 30px;
+margin-left: 20px;
+}
+.bannritem h4{
+     padding-bottom: 10px;
+     color: #666666;
+}
+.bannritem ul li{
+     padding-bottom: 10px;
+     color: #666666;
+     scale: 1;
+}
+.bannritem ul li:hover{
+     scale: 1.01;
+     color: rgb(12, 11, 11);
+}.bannrbottomitem{
+     padding-bottom: 30px;
+     border-bottom:2px solid red ;
+}
+.bottomitem{
+     display: flex;
+     width: 900px;
+     padding-bottom:30px;
+}
+.bottomitemleft{
+     flex-basis: 60%;
+     
+}
+.bottomitemright{
+     flex-grow: 1;
+    
+}
+.bottomitemleft h2{
+     padding-bottom: 10px;
+     font-weight:400;
+     font-size: 18px;
+     color: #666666;
+    
+}.bottomitemleft h1{
+     font-weight: 400;
+}
+.bottomitemleft h1:hover{
+     color: #666666;
+}
+
+
+.bottomitemleft p{
+     padding-bottom:10px ;
+     color: #666666;
+}
+.bottomitemleft h4{
+     font-weight: 200;
+     color: #666666;
+}
+.bottomitemleft h1{
+     padding-bottom: 10px;
+}
+.bottomitemright{
+     overflow: hidden;
+}
+.bottomrightimg1{
+     background-image: url(images/images11.jpg);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+     padding: 15px;
+     scale: 1;
+}
+.bottomrightimg1:hover{
+     scale: 1.02;
+
+}
+.bottomrightimg2{
+     background-image: url(images/images12.jpg);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+      padding: 15px;
+       scale: 1;
+}
+.bottomrightimg2:hover{
+     scale: 1.02;
+}
+.bottomrightimg3{
+     background-image: url(images/Oakley-x-Meta_Thumbnail.gif);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+      padding: 15px;
+       scale: 1;
+}
+.bottomrightimg3:hover{
+     scale: 1.02;
+}
+.bottomrightimg4{
+     background-image: url(images/Passkey_Thumbnail.gif);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+      padding: 15px;
+       scale: 1;
+}
+.bottomrightimg4:hover{
+     scale: 1.02;
+}
+.bottomrightimg5{
+     background-image: url(images/Video-Production-Unification-on-Facebook_Thumbnail-1.jpg);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+      padding: 15px;
+       scale: 1;
+}
+.bottomrightimg5:hover{
+     scale: 1.02;
+}
+.bottomrightimg6{
+     background-image: url(images/Threads-Fediverse-Feed_Thumbnail.jpg);
+     background-position:  center;
+     background-size: cover;
+     width: 100%;
+     height: 250px;
+      padding: 15px;
+       scale: 1;
+      
+     
+} .bottomrightimg6:hover{
+     scale: 1.02;
+}
+.see{
+    margin:10px 282px;
+
+}
+.see img{
+     rotate: 90deg;
+}
+.links{
+     background-color: #b9b4b4;
+     padding: 30px;
+     margin: auto;
+     display: block;
+}
+.links>ul{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-items: center;
+    justify-content: center;
+
+}
+.links>ul>li>h3{
+     text-transform: uppercase;
+     font-weight: 500;
+}
+footer{
+     width: 100%;
+     margin: auto;
+}
+.footerbottom{
+     width: 1270px;
+     margin: 30px auto;
+     display: grid;
+     grid-template-columns: repeat(4,1fr);
+}
+.icon{
+     display: flex;
+     align-items: center;
+     gap: 5px;
+}
+.icon i{
+     color: #0080FB;
+}
+.socialmediaicons{
+     padding-top:20px ;
+}
+.socialmediaicons i{
+     font-size: 30px;
+}
+.bottommanuitem {
+     padding-bottom: 10px;
+}
+.bottommanuitem h4{
+    padding: 10px 0px ;
+    font-size: 18px;
+    font-weight: 500;
+}
+.bottommanuitem ul li{
+     padding: 8px 0px;
+     color: #666666;
+}
